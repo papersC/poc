@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (defence in depth — never commit a key)
+.env
+.env.*
+*.key
+secrets.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Claude Code local state
+.claude/
+
+# Local sample-run artifacts (keep canonical ones, ignore the experimental sample)
+data/agents_real_sample.json
+
+# Local runtime artifacts kept out of the repo
+*.log
+.coverage
+htmlcov/

@@ -1,0 +1,2009 @@
+{
+  "config": {
+    "model": "claude-sonnet-4-5",
+    "self_critique": false,
+    "using_api": false
+  },
+  "rows": [
+    {
+      "project_id": "PRJ-00000",
+      "unified_risk": 20.88504284772133,
+      "risk_ci_low": 17.626983218660207,
+      "risk_ci_high": 24.143102476782452,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.002654537000125856
+    },
+    {
+      "project_id": "PRJ-00001",
+      "unified_risk": 17.193337142211902,
+      "risk_ci_low": 13.916832413989876,
+      "risk_ci_high": 20.469841870433928,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012938090003444813
+    },
+    {
+      "project_id": "PRJ-00002",
+      "unified_risk": 20.748167605334366,
+      "risk_ci_low": 17.267726104999195,
+      "risk_ci_high": 24.228609105669538,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0008772880000833538
+    },
+    {
+      "project_id": "PRJ-00003",
+      "unified_risk": 24.667413397079713,
+      "risk_ci_low": 21.11337480399577,
+      "risk_ci_high": 28.221451990163654,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007042609995551175
+    },
+    {
+      "project_id": "PRJ-00004",
+      "unified_risk": 13.668565577427987,
+      "risk_ci_low": 10.608098345770859,
+      "risk_ci_high": 16.729032809085115,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007758789997751592
+    },
+    {
+      "project_id": "PRJ-00005",
+      "unified_risk": 28.554314692634954,
+      "risk_ci_low": 23.96419063225955,
+      "risk_ci_high": 33.144438753010355,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007566229996882612
+    },
+    {
+      "project_id": "PRJ-00006",
+      "unified_risk": 13.66604507352924,
+      "risk_ci_low": 9.878303792139432,
+      "risk_ci_high": 17.453786354919046,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012786040006176336
+    },
+    {
+      "project_id": "PRJ-00007",
+      "unified_risk": 6.310607803354719,
+      "risk_ci_low": 2.7833747540276206,
+      "risk_ci_high": 9.837840852681817,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.000984113999948022
+    },
+    {
+      "project_id": "PRJ-00008",
+      "unified_risk": 9.451385438239026,
+      "risk_ci_low": 5.869618370764146,
+      "risk_ci_high": 13.033152505713906,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0008786759999566129
+    },
+    {
+      "project_id": "PRJ-00009",
+      "unified_risk": 25.55583970664353,
+      "risk_ci_low": 22.288522264859495,
+      "risk_ci_high": 28.823157148427562,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007246360000863206
+    },
+    {
+      "project_id": "PRJ-00010",
+      "unified_risk": 20.025682560106194,
+      "risk_ci_low": 16.12082248832464,
+      "risk_ci_high": 23.930542631887747,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007378170002994011
+    },
+    {
+      "project_id": "PRJ-00011",
+      "unified_risk": 34.2544760200314,
+      "risk_ci_low": 30.65182166165602,
+      "risk_ci_high": 37.85713037840678,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0006856980007796665
+    },
+    {
+      "project_id": "PRJ-00012",
+      "unified_risk": 12.39708581418924,
+      "risk_ci_low": 9.086423159640013,
+      "risk_ci_high": 15.707748468738465,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0011071590006395127
+    },
+    {
+      "project_id": "PRJ-00013",
+      "unified_risk": 20.183901662691724,
+      "risk_ci_low": 16.60922002614273,
+      "risk_ci_high": 23.75858329924072,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012247320000824402
+    },
+    {
+      "project_id": "PRJ-00014",
+      "unified_risk": 13.872211030730515,
+      "risk_ci_low": 10.890163396938707,
+      "risk_ci_high": 16.854258664522323,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.001033445000757638
+    },
+    {
+      "project_id": "PRJ-00015",
+      "unified_risk": 16.792929339794355,
+      "risk_ci_low": 12.597614804304047,
+      "risk_ci_high": 20.988243875284663,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007583690003230004
+    },
+    {
+      "project_id": "PRJ-00016",
+      "unified_risk": 11.36353859249534,
+      "risk_ci_low": 7.11958200032729,
+      "risk_ci_high": 15.60749518466339,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0007088199999998324
+    },
+    {
+      "project_id": "PRJ-00017",
+      "unified_risk": 17.773526240819585,
+      "risk_ci_low": 14.690972777023514,
+      "risk_ci_high": 20.856079704615656,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0008226250001825974
+    },
+    {
+      "project_id": "PRJ-00018",
+      "unified_risk": 18.695655007379923,
+      "risk_ci_low": 15.360242602558618,
+      "risk_ci_high": 22.031067412201228,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0011600629995882628
+    },
+    {
+      "project_id": "PRJ-00019",
+      "unified_risk": 12.867760088954743,
+      "risk_ci_low": 8.990247899167457,
+      "risk_ci_high": 16.74527227874203,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009045609995155246
+    },
+    {
+      "project_id": "PRJ-00020",
+      "unified_risk": 13.483700178126458,
+      "risk_ci_low": 10.293977317199507,
+      "risk_ci_high": 16.673423039053407,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007672349993299576
+    },
+    {
+      "project_id": "PRJ-00021",
+      "unified_risk": 11.207245181458255,
+      "risk_ci_low": 8.151293470692808,
+      "risk_ci_high": 14.263196892223702,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0008904659998734132
+    },
+    {
+      "project_id": "PRJ-00022",
+      "unified_risk": 13.668159388076518,
+      "risk_ci_low": 10.42581143734316,
+      "risk_ci_high": 16.910507338809875,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0008846339997035102
+    },
+    {
+      "project_id": "PRJ-00023",
+      "unified_risk": 31.225691073343555,
+      "risk_ci_low": 27.905215110634,
+      "risk_ci_high": 34.54616703605311,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0010638760004439973
+    },
+    {
+      "project_id": "PRJ-00024",
+      "unified_risk": 14.588558876432947,
+      "risk_ci_low": 11.192946173081724,
+      "risk_ci_high": 17.984171579784167,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012984420000066166
+    },
+    {
+      "project_id": "PRJ-00025",
+      "unified_risk": 14.806653027548805,
+      "risk_ci_low": 11.971614639191298,
+      "risk_ci_high": 17.641691415906312,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0015461420007341076
+    },
+    {
+      "project_id": "PRJ-00026",
+      "unified_risk": 17.81765948679167,
+      "risk_ci_low": 15.125105576837901,
+      "risk_ci_high": 20.510213396745435,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007887750007284922
+    },
+    {
+      "project_id": "PRJ-00027",
+      "unified_risk": 21.686040786872326,
+      "risk_ci_low": 18.026786731246546,
+      "risk_ci_high": 25.345294842498106,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007112140001481748
+    },
+    {
+      "project_id": "PRJ-00028",
+      "unified_risk": 18.910555488871708,
+      "risk_ci_low": 14.801732517403662,
+      "risk_ci_high": 23.01937846033975,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012807220000468078
+    },
+    {
+      "project_id": "PRJ-00029",
+      "unified_risk": 20.653139115851104,
+      "risk_ci_low": 16.174225292922873,
+      "risk_ci_high": 25.132052938779335,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012674189993049367
+    },
+    {
+      "project_id": "PRJ-00030",
+      "unified_risk": 15.362222942540892,
+      "risk_ci_low": 12.222790339602463,
+      "risk_ci_high": 18.501655545479323,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006731109997417661
+    },
+    {
+      "project_id": "PRJ-00031",
+      "unified_risk": 27.63065778512909,
+      "risk_ci_low": 23.80821378816988,
+      "risk_ci_high": 31.453101782088304,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007590019995404873
+    },
+    {
+      "project_id": "PRJ-00032",
+      "unified_risk": 31.8880151890602,
+      "risk_ci_low": 27.787517173374578,
+      "risk_ci_high": 35.98851320474582,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006837760001872084
+    },
+    {
+      "project_id": "PRJ-00033",
+      "unified_risk": 25.77175791714588,
+      "risk_ci_low": 22.074051810174314,
+      "risk_ci_high": 29.469464024117446,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007373890002781991
+    },
+    {
+      "project_id": "PRJ-00034",
+      "unified_risk": 19.98697378948546,
+      "risk_ci_low": 16.835772321901793,
+      "risk_ci_high": 23.13817525706913,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0011837409992949688
+    },
+    {
+      "project_id": "PRJ-00035",
+      "unified_risk": 15.176046427817418,
+      "risk_ci_low": 11.562271008664377,
+      "risk_ci_high": 18.78982184697046,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010998950001521735
+    },
+    {
+      "project_id": "PRJ-00036",
+      "unified_risk": 8.700122694806604,
+      "risk_ci_low": 5.279596725778186,
+      "risk_ci_high": 12.120648663835022,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.001376336000248557
+    },
+    {
+      "project_id": "PRJ-00037",
+      "unified_risk": 20.34360618697887,
+      "risk_ci_low": 16.831837461743937,
+      "risk_ci_high": 23.855374912213804,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007480940003006253
+    },
+    {
+      "project_id": "PRJ-00038",
+      "unified_risk": 22.378057956317573,
+      "risk_ci_low": 18.306979041945723,
+      "risk_ci_high": 26.449136870689422,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007488900000680587
+    },
+    {
+      "project_id": "PRJ-00039",
+      "unified_risk": 9.639986782815468,
+      "risk_ci_low": 6.138869137065964,
+      "risk_ci_high": 13.141104428564972,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.001132016999690677
+    },
+    {
+      "project_id": "PRJ-00040",
+      "unified_risk": 19.664757573399214,
+      "risk_ci_low": 16.07969943939135,
+      "risk_ci_high": 23.249815707407077,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.001061689999914961
+    },
+    {
+      "project_id": "PRJ-00041",
+      "unified_risk": 17.532424196248904,
+      "risk_ci_low": 14.009474046801312,
+      "risk_ci_high": 21.055374345696496,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0008471440005450859
+    },
+    {
+      "project_id": "PRJ-00042",
+      "unified_risk": 13.824492735843318,
+      "risk_ci_low": 9.956231455283497,
+      "risk_ci_high": 17.69275401640314,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.000805228999524843
+    },
+    {
+      "project_id": "PRJ-00043",
+      "unified_risk": 12.568434594143412,
+      "risk_ci_low": 9.017647042834957,
+      "risk_ci_high": 16.119222145451864,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007471360004274175
+    },
+    {
+      "project_id": "PRJ-00044",
+      "unified_risk": 27.399853415524444,
+      "risk_ci_low": 24.12220653551819,
+      "risk_ci_high": 30.6775002955307,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.00071876699985296
+    },
+    {
+      "project_id": "PRJ-00045",
+      "unified_risk": 16.96596076900343,
+      "risk_ci_low": 13.490587159922717,
+      "risk_ci_high": 20.441334378084147,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.001269417000003159
+    },
+    {
+      "project_id": "PRJ-00046",
+      "unified_risk": 26.120624847301272,
+      "risk_ci_low": 22.90065619050676,
+      "risk_ci_high": 29.340593504095786,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.000777285999902233
+    },
+    {
+      "project_id": "PRJ-00047",
+      "unified_risk": 14.60248673368795,
+      "risk_ci_low": 10.947441680381583,
+      "risk_ci_high": 18.257531786994317,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007736440002190648
+    },
+    {
+      "project_id": "PRJ-00048",
+      "unified_risk": 21.259813186267557,
+      "risk_ci_low": 17.17530594130176,
+      "risk_ci_high": 25.344320431233353,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.00069924300078128
+    },
+    {
+      "project_id": "PRJ-00049",
+      "unified_risk": 11.452295909005231,
+      "risk_ci_low": 7.420067708061267,
+      "risk_ci_high": 15.484524109949195,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0007005269999353914
+    },
+    {
+      "project_id": "PRJ-00050",
+      "unified_risk": 42.290485923257144,
+      "risk_ci_low": 38.5263539129336,
+      "risk_ci_high": 46.05461793358069,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0006697899998471257
+    },
+    {
+      "project_id": "PRJ-00051",
+      "unified_risk": 35.25365790905712,
+      "risk_ci_low": 31.74675001648622,
+      "risk_ci_high": 38.76056580162802,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0007116870001482312
+    },
+    {
+      "project_id": "PRJ-00052",
+      "unified_risk": 25.67519177435262,
+      "risk_ci_low": 22.255070021420597,
+      "risk_ci_high": 29.09531352728464,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0009980969998650835
+    },
+    {
+      "project_id": "PRJ-00053",
+      "unified_risk": 38.35506843784371,
+      "risk_ci_low": 34.59469209498866,
+      "risk_ci_high": 42.115444780698766,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0008758629992371425
+    },
+    {
+      "project_id": "PRJ-00054",
+      "unified_risk": 18.243997050608666,
+      "risk_ci_low": 14.697331427192395,
+      "risk_ci_high": 21.790662674024937,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007052159999147989
+    },
+    {
+      "project_id": "PRJ-00055",
+      "unified_risk": 12.181005842051967,
+      "risk_ci_low": 8.548975700789693,
+      "risk_ci_high": 15.81303598331424,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006621439997616108
+    },
+    {
+      "project_id": "PRJ-00056",
+      "unified_risk": 17.604987299239657,
+      "risk_ci_low": 14.347168779362034,
+      "risk_ci_high": 20.862805819117277,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007269239995366661
+    },
+    {
+      "project_id": "PRJ-00057",
+      "unified_risk": 18.206426002716892,
+      "risk_ci_low": 14.5425004748781,
+      "risk_ci_high": 21.870351530555684,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.000691018999532389
+    },
+    {
+      "project_id": "PRJ-00058",
+      "unified_risk": 20.986805825545645,
+      "risk_ci_low": 18.00366268029854,
+      "risk_ci_high": 23.96994897079275,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012279259999559144
+    },
+    {
+      "project_id": "PRJ-00059",
+      "unified_risk": 29.634429943390167,
+      "risk_ci_low": 25.60460716184135,
+      "risk_ci_high": 33.66425272493898,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008856650001689559
+    },
+    {
+      "project_id": "PRJ-00060",
+      "unified_risk": 36.6554193424661,
+      "risk_ci_low": 33.03280715272663,
+      "risk_ci_high": 40.27803153220556,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0008472479994452442
+    },
+    {
+      "project_id": "PRJ-00061",
+      "unified_risk": 29.660137888178504,
+      "risk_ci_low": 25.986268824517893,
+      "risk_ci_high": 33.334006951839115,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007038529993224074
+    },
+    {
+      "project_id": "PRJ-00062",
+      "unified_risk": 10.573026871177442,
+      "risk_ci_low": 6.970346888142647,
+      "risk_ci_high": 14.175706854212237,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0006911150003361399
+    },
+    {
+      "project_id": "PRJ-00063",
+      "unified_risk": 37.19597584396558,
+      "risk_ci_low": 33.707981190259204,
+      "risk_ci_high": 40.68397049767195,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0007062759996188106
+    },
+    {
+      "project_id": "PRJ-00064",
+      "unified_risk": 22.73788916616956,
+      "risk_ci_low": 18.949193268417094,
+      "risk_ci_high": 26.526585063922024,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008314110000355868
+    },
+    {
+      "project_id": "PRJ-00065",
+      "unified_risk": 28.449227984976766,
+      "risk_ci_low": 24.828802966065737,
+      "risk_ci_high": 32.069653003887794,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008333780006068991
+    },
+    {
+      "project_id": "PRJ-00066",
+      "unified_risk": 10.355329777425393,
+      "risk_ci_low": 6.888764851396611,
+      "risk_ci_high": 13.821894703454173,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0009622469997339067
+    },
+    {
+      "project_id": "PRJ-00067",
+      "unified_risk": 24.64127479234655,
+      "risk_ci_low": 21.30397662914339,
+      "risk_ci_high": 27.978572955549712,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007338699997490039
+    },
+    {
+      "project_id": "PRJ-00068",
+      "unified_risk": 18.35373156292541,
+      "risk_ci_low": 14.70078763387169,
+      "risk_ci_high": 22.00667549197913,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007198160001280485
+    },
+    {
+      "project_id": "PRJ-00069",
+      "unified_risk": 20.67411015289629,
+      "risk_ci_low": 16.977239381213305,
+      "risk_ci_high": 24.370980924579275,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006467960001828033
+    },
+    {
+      "project_id": "PRJ-00070",
+      "unified_risk": 18.682895611807403,
+      "risk_ci_low": 14.583337046879668,
+      "risk_ci_high": 22.782454176735136,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006787239999539452
+    },
+    {
+      "project_id": "PRJ-00071",
+      "unified_risk": 26.08043899816131,
+      "risk_ci_low": 22.295952217476913,
+      "risk_ci_high": 29.864925778845706,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0009233669998138794
+    },
+    {
+      "project_id": "PRJ-00072",
+      "unified_risk": 31.243121221354308,
+      "risk_ci_low": 28.241650177239208,
+      "risk_ci_high": 34.24459226546941,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0010496890008653281
+    },
+    {
+      "project_id": "PRJ-00073",
+      "unified_risk": 19.17148452924955,
+      "risk_ci_low": 16.01659982198228,
+      "risk_ci_high": 22.326369236516822,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007357679996857769
+    },
+    {
+      "project_id": "PRJ-00074",
+      "unified_risk": 31.468622226860965,
+      "risk_ci_low": 28.02903438361919,
+      "risk_ci_high": 34.90821007010274,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007208830002127797
+    },
+    {
+      "project_id": "PRJ-00075",
+      "unified_risk": 27.045473141563043,
+      "risk_ci_low": 23.792509971391386,
+      "risk_ci_high": 30.2984363117347,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007152119997044792
+    },
+    {
+      "project_id": "PRJ-00076",
+      "unified_risk": 10.307789940145987,
+      "risk_ci_low": 6.845062193046974,
+      "risk_ci_high": 13.770517687245,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0007231019999380806
+    },
+    {
+      "project_id": "PRJ-00077",
+      "unified_risk": 5.66292596828694,
+      "risk_ci_low": 3.5061370946343065,
+      "risk_ci_high": 7.8197148419395734,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0009937260001606774
+    },
+    {
+      "project_id": "PRJ-00078",
+      "unified_risk": 12.238149533407757,
+      "risk_ci_low": 8.926920510870776,
+      "risk_ci_high": 15.549378555944738,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009709699997983989
+    },
+    {
+      "project_id": "PRJ-00079",
+      "unified_risk": 13.687667045950224,
+      "risk_ci_low": 9.366335377463898,
+      "risk_ci_high": 18.00899871443655,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010385699997641495
+    },
+    {
+      "project_id": "PRJ-00080",
+      "unified_risk": 18.578403882040455,
+      "risk_ci_low": 15.189669177766625,
+      "risk_ci_high": 21.967138586314285,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007396700002573198
+    },
+    {
+      "project_id": "PRJ-00081",
+      "unified_risk": 27.435867553948235,
+      "risk_ci_low": 23.90844790392224,
+      "risk_ci_high": 30.96328720397423,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.00066630899982556
+    },
+    {
+      "project_id": "PRJ-00082",
+      "unified_risk": 25.652504481307286,
+      "risk_ci_low": 21.660042545834724,
+      "risk_ci_high": 29.644966416779848,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006476370008385857
+    },
+    {
+      "project_id": "PRJ-00083",
+      "unified_risk": 27.412739328608147,
+      "risk_ci_low": 23.49260077729577,
+      "risk_ci_high": 31.332877879920524,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008797130003586062
+    },
+    {
+      "project_id": "PRJ-00084",
+      "unified_risk": 26.12994708087777,
+      "risk_ci_low": 22.979759119467865,
+      "risk_ci_high": 29.280135042287675,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008071680003922665
+    },
+    {
+      "project_id": "PRJ-00085",
+      "unified_risk": 13.500893312793341,
+      "risk_ci_low": 9.939377302016627,
+      "risk_ci_high": 17.062409323570055,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009141919999819947
+    },
+    {
+      "project_id": "PRJ-00086",
+      "unified_risk": 37.31689515827117,
+      "risk_ci_low": 33.43688754207086,
+      "risk_ci_high": 41.19690277447148,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0009647449996919022
+    },
+    {
+      "project_id": "PRJ-00087",
+      "unified_risk": 21.7839243810179,
+      "risk_ci_low": 18.390921215030815,
+      "risk_ci_high": 25.176927547004986,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008124000005409471
+    },
+    {
+      "project_id": "PRJ-00088",
+      "unified_risk": 25.398857614132773,
+      "risk_ci_low": 21.52410894585504,
+      "risk_ci_high": 29.273606282410505,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006678179997834377
+    },
+    {
+      "project_id": "PRJ-00089",
+      "unified_risk": 24.480637148597122,
+      "risk_ci_low": 20.5025327469833,
+      "risk_ci_high": 28.458741550210945,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006429070008380222
+    },
+    {
+      "project_id": "PRJ-00090",
+      "unified_risk": 25.891676981042597,
+      "risk_ci_low": 22.565210402434353,
+      "risk_ci_high": 29.21814355965084,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0010435660005896352
+    },
+    {
+      "project_id": "PRJ-00091",
+      "unified_risk": 15.918450171939824,
+      "risk_ci_low": 11.852959984819579,
+      "risk_ci_high": 19.98394035906007,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010437160008223145
+    },
+    {
+      "project_id": "PRJ-00092",
+      "unified_risk": 14.466826270929662,
+      "risk_ci_low": 10.711682655549607,
+      "risk_ci_high": 18.221969886309715,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.000724534999790194
+    },
+    {
+      "project_id": "PRJ-00093",
+      "unified_risk": 34.522320894321815,
+      "risk_ci_low": 30.57446815928779,
+      "risk_ci_high": 38.47017362935584,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0006744089996573166
+    },
+    {
+      "project_id": "PRJ-00094",
+      "unified_risk": 19.876923751847535,
+      "risk_ci_low": 16.46602956859324,
+      "risk_ci_high": 23.28781793510183,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006472980003309203
+    },
+    {
+      "project_id": "PRJ-00095",
+      "unified_risk": 27.44130333474895,
+      "risk_ci_low": 23.818064421342125,
+      "risk_ci_high": 31.064542248155778,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008296960004372522
+    },
+    {
+      "project_id": "PRJ-00096",
+      "unified_risk": 28.57385338488609,
+      "risk_ci_low": 24.89659697020591,
+      "risk_ci_high": 32.251109799566265,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0011681750002026092
+    },
+    {
+      "project_id": "PRJ-00097",
+      "unified_risk": 17.187699080560705,
+      "risk_ci_low": 13.569488810755681,
+      "risk_ci_high": 20.80590935036573,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009155789994110819
+    },
+    {
+      "project_id": "PRJ-00098",
+      "unified_risk": 14.163404612749614,
+      "risk_ci_low": 11.476362837886812,
+      "risk_ci_high": 16.85044638761242,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.000723074999768869
+    },
+    {
+      "project_id": "PRJ-00099",
+      "unified_risk": 12.716646807664596,
+      "risk_ci_low": 8.708729585325724,
+      "risk_ci_high": 16.724564030003467,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006670710008620517
+    },
+    {
+      "project_id": "PRJ-00100",
+      "unified_risk": 18.86951106946241,
+      "risk_ci_low": 15.62642216993473,
+      "risk_ci_high": 22.11259996899009,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006762719995094812
+    },
+    {
+      "project_id": "PRJ-00101",
+      "unified_risk": 12.033445231721034,
+      "risk_ci_low": 8.820172961302017,
+      "risk_ci_high": 15.24671750214005,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007139489998735371
+    },
+    {
+      "project_id": "PRJ-00102",
+      "unified_risk": 17.400408920637112,
+      "risk_ci_low": 13.857866794729098,
+      "risk_ci_high": 20.942951046545126,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007404269999824464
+    },
+    {
+      "project_id": "PRJ-00103",
+      "unified_risk": 17.400204839076892,
+      "risk_ci_low": 13.417095696811664,
+      "risk_ci_high": 21.38331398134212,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.001071652000064205
+    },
+    {
+      "project_id": "PRJ-00104",
+      "unified_risk": 31.397245980250545,
+      "risk_ci_low": 27.681488736683306,
+      "risk_ci_high": 35.113003223817785,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0009271039998566266
+    },
+    {
+      "project_id": "PRJ-00105",
+      "unified_risk": 18.883112154243733,
+      "risk_ci_low": 14.620900429170806,
+      "risk_ci_high": 23.14532387931666,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007126609998522326
+    },
+    {
+      "project_id": "PRJ-00106",
+      "unified_risk": 17.91322765469873,
+      "risk_ci_low": 14.120594325840125,
+      "risk_ci_high": 21.705860983557336,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007665670000278624
+    },
+    {
+      "project_id": "PRJ-00107",
+      "unified_risk": 17.816602058118725,
+      "risk_ci_low": 14.187517758638283,
+      "risk_ci_high": 21.44568635759917,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007037699997454183
+    },
+    {
+      "project_id": "PRJ-00108",
+      "unified_risk": 17.634936632026438,
+      "risk_ci_low": 14.234394136211701,
+      "risk_ci_high": 21.035479127841175,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006711949999953504
+    },
+    {
+      "project_id": "PRJ-00109",
+      "unified_risk": 22.60355693606184,
+      "risk_ci_low": 19.58211629093698,
+      "risk_ci_high": 25.624997581186697,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0010982280000462197
+    },
+    {
+      "project_id": "PRJ-00110",
+      "unified_risk": 22.17689844253377,
+      "risk_ci_low": 18.74175308732813,
+      "risk_ci_high": 25.612043797739407,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008621649994893232
+    },
+    {
+      "project_id": "PRJ-00111",
+      "unified_risk": 13.565661296964686,
+      "risk_ci_low": 10.152724281165838,
+      "risk_ci_high": 16.978598312763534,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007065760000841692
+    },
+    {
+      "project_id": "PRJ-00112",
+      "unified_risk": 27.77297232076087,
+      "risk_ci_low": 24.09891482565563,
+      "risk_ci_high": 31.447029815866113,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008128069994199905
+    },
+    {
+      "project_id": "PRJ-00113",
+      "unified_risk": 23.471417021204875,
+      "risk_ci_low": 19.868668297428655,
+      "risk_ci_high": 27.074165744981094,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006658749998678104
+    },
+    {
+      "project_id": "PRJ-00114",
+      "unified_risk": 17.315676247941315,
+      "risk_ci_low": 13.999653608535263,
+      "risk_ci_high": 20.63169888734737,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006956950001040241
+    },
+    {
+      "project_id": "PRJ-00115",
+      "unified_risk": 20.62456344313214,
+      "risk_ci_low": 17.09528291428175,
+      "risk_ci_high": 24.15384397198253,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009396450004715007
+    },
+    {
+      "project_id": "PRJ-00116",
+      "unified_risk": 24.259197068310236,
+      "risk_ci_low": 20.577701423597226,
+      "risk_ci_high": 27.940692713023246,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0010560939999777474
+    },
+    {
+      "project_id": "PRJ-00117",
+      "unified_risk": 15.64138976520675,
+      "risk_ci_low": 12.021933688703268,
+      "risk_ci_high": 19.260845841710232,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.000825101999907929
+    },
+    {
+      "project_id": "PRJ-00118",
+      "unified_risk": 22.896867044652826,
+      "risk_ci_low": 18.965640441183005,
+      "risk_ci_high": 26.828093648122646,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007053059998725075
+    },
+    {
+      "project_id": "PRJ-00119",
+      "unified_risk": 16.154988031157487,
+      "risk_ci_low": 12.137790910741035,
+      "risk_ci_high": 20.172185151573938,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006686189999527414
+    },
+    {
+      "project_id": "PRJ-00120",
+      "unified_risk": 9.533917756123675,
+      "risk_ci_low": 5.68300971895405,
+      "risk_ci_high": 13.384825793293299,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0007081980002112687
+    },
+    {
+      "project_id": "PRJ-00121",
+      "unified_risk": 30.723925330372403,
+      "risk_ci_low": 27.2136027661377,
+      "risk_ci_high": 34.23424789460711,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008136309998008073
+    },
+    {
+      "project_id": "PRJ-00122",
+      "unified_risk": 25.965391372492494,
+      "risk_ci_low": 22.41353042232071,
+      "risk_ci_high": 29.517252322664277,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007952129999466706
+    },
+    {
+      "project_id": "PRJ-00123",
+      "unified_risk": 22.146005810532635,
+      "risk_ci_low": 18.69754741728356,
+      "risk_ci_high": 25.594464203781712,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008694819998709136
+    },
+    {
+      "project_id": "PRJ-00124",
+      "unified_risk": 35.63345894158551,
+      "risk_ci_low": 32.092416596719616,
+      "risk_ci_high": 39.1745012864514,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0007210490002762526
+    },
+    {
+      "project_id": "PRJ-00125",
+      "unified_risk": 34.70281002116782,
+      "risk_ci_low": 30.897377313092935,
+      "risk_ci_high": 38.50824272924271,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0006812250003349618
+    },
+    {
+      "project_id": "PRJ-00126",
+      "unified_risk": 22.471365007325105,
+      "risk_ci_low": 19.059292542002762,
+      "risk_ci_high": 25.883437472647447,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006724200002281577
+    },
+    {
+      "project_id": "PRJ-00127",
+      "unified_risk": 10.81015268763793,
+      "risk_ci_low": 7.654620501601693,
+      "risk_ci_high": 13.965684873674165,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0006789689996367088
+    },
+    {
+      "project_id": "PRJ-00128",
+      "unified_risk": 32.459944229528595,
+      "risk_ci_low": 28.890753565345832,
+      "risk_ci_high": 36.02913489371136,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0006551449996550218
+    },
+    {
+      "project_id": "PRJ-00129",
+      "unified_risk": 32.335182100594096,
+      "risk_ci_low": 28.82616796392628,
+      "risk_ci_high": 35.84419623726191,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0008666180001455359
+    },
+    {
+      "project_id": "PRJ-00130",
+      "unified_risk": 32.114287078994316,
+      "risk_ci_low": 28.4161755185619,
+      "risk_ci_high": 35.81239863942673,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0010659700001269812
+    },
+    {
+      "project_id": "PRJ-00131",
+      "unified_risk": 31.553540096127165,
+      "risk_ci_low": 28.017792463265845,
+      "risk_ci_high": 35.08928772898849,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0007180079992394894
+    },
+    {
+      "project_id": "PRJ-00132",
+      "unified_risk": 16.42302585495255,
+      "risk_ci_low": 12.838577595127985,
+      "risk_ci_high": 20.00747411477711,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007172420000642887
+    },
+    {
+      "project_id": "PRJ-00133",
+      "unified_risk": 18.655534531490613,
+      "risk_ci_low": 15.573681716528782,
+      "risk_ci_high": 21.737387346452444,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006521239993162453
+    },
+    {
+      "project_id": "PRJ-00134",
+      "unified_risk": 18.60749868850338,
+      "risk_ci_low": 15.471581452785664,
+      "risk_ci_high": 21.743415924221097,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007198699995569768
+    },
+    {
+      "project_id": "PRJ-00135",
+      "unified_risk": 33.75280879736344,
+      "risk_ci_low": 30.223891308411865,
+      "risk_ci_high": 37.28172628631502,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.0008965910001279553
+    },
+    {
+      "project_id": "PRJ-00136",
+      "unified_risk": 25.387606403568416,
+      "risk_ci_low": 21.635112209812338,
+      "risk_ci_high": 29.140100597324494,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.001080674999684561
+    },
+    {
+      "project_id": "PRJ-00137",
+      "unified_risk": 13.63515524670403,
+      "risk_ci_low": 9.78760508093517,
+      "risk_ci_high": 17.482705412472892,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007120089994714363
+    },
+    {
+      "project_id": "PRJ-00138",
+      "unified_risk": 25.62967063097344,
+      "risk_ci_low": 22.209679936664184,
+      "risk_ci_high": 29.049661325282695,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006847790000392706
+    },
+    {
+      "project_id": "PRJ-00139",
+      "unified_risk": 13.112817767732544,
+      "risk_ci_low": 9.448925076813854,
+      "risk_ci_high": 16.776710458651234,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.00103493700044055
+    },
+    {
+      "project_id": "PRJ-00140",
+      "unified_risk": 26.748506256781848,
+      "risk_ci_low": 22.79455262847382,
+      "risk_ci_high": 30.702459885089876,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.000746421000258124
+    },
+    {
+      "project_id": "PRJ-00141",
+      "unified_risk": 25.302910643649966,
+      "risk_ci_low": 21.555332953737235,
+      "risk_ci_high": 29.050488333562697,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0010397089999969467
+    },
+    {
+      "project_id": "PRJ-00142",
+      "unified_risk": 28.61817190043771,
+      "risk_ci_low": 25.504065997785712,
+      "risk_ci_high": 31.732277803089705,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.001061051999386109
+    },
+    {
+      "project_id": "PRJ-00143",
+      "unified_risk": 10.406586915821554,
+      "risk_ci_low": 6.968552156542673,
+      "risk_ci_high": 13.844621675100436,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0011206210001546424
+    },
+    {
+      "project_id": "PRJ-00144",
+      "unified_risk": 15.178955547509904,
+      "risk_ci_low": 11.868091282809125,
+      "risk_ci_high": 18.489819812210683,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0008364329996766173
+    },
+    {
+      "project_id": "PRJ-00145",
+      "unified_risk": 23.687059647597785,
+      "risk_ci_low": 20.45702824134092,
+      "risk_ci_high": 26.917091053854648,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007558710003650049
+    },
+    {
+      "project_id": "PRJ-00146",
+      "unified_risk": 26.86424445828866,
+      "risk_ci_low": 23.570963080615385,
+      "risk_ci_high": 30.157525835961934,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007028240006548003
+    },
+    {
+      "project_id": "PRJ-00147",
+      "unified_risk": 14.158719959452574,
+      "risk_ci_low": 10.383503006735738,
+      "risk_ci_high": 17.933936912169408,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012062629994034069
+    },
+    {
+      "project_id": "PRJ-00148",
+      "unified_risk": 16.0978382035777,
+      "risk_ci_low": 12.721503030684634,
+      "risk_ci_high": 19.47417337647077,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0012607409998963703
+    },
+    {
+      "project_id": "PRJ-00149",
+      "unified_risk": 18.98017114126322,
+      "risk_ci_low": 15.791747279248785,
+      "risk_ci_high": 22.168595003277655,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009580819996699574
+    },
+    {
+      "project_id": "PRJ-00150",
+      "unified_risk": 26.800709293543253,
+      "risk_ci_low": 23.796673793442096,
+      "risk_ci_high": 29.80474479364441,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.000904496000657673
+    },
+    {
+      "project_id": "PRJ-00151",
+      "unified_risk": 14.4221642882451,
+      "risk_ci_low": 11.695072488122662,
+      "risk_ci_high": 17.149256088367537,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007627099994351738
+    },
+    {
+      "project_id": "PRJ-00152",
+      "unified_risk": 8.854892568030404,
+      "risk_ci_low": 6.045184342260262,
+      "risk_ci_high": 11.664600793800547,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0008264839998446405
+    },
+    {
+      "project_id": "PRJ-00153",
+      "unified_risk": 18.320718993927834,
+      "risk_ci_low": 14.894196206005091,
+      "risk_ci_high": 21.747241781850576,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0011133899997730623
+    },
+    {
+      "project_id": "PRJ-00154",
+      "unified_risk": 9.053339137241716,
+      "risk_ci_low": 6.401503535127607,
+      "risk_ci_high": 11.705174739355826,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0010340130002077785
+    },
+    {
+      "project_id": "PRJ-00155",
+      "unified_risk": 15.57658542141016,
+      "risk_ci_low": 12.403490411239538,
+      "risk_ci_high": 18.74968043158078,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007539109992649173
+    },
+    {
+      "project_id": "PRJ-00156",
+      "unified_risk": 16.339760651956503,
+      "risk_ci_low": 12.584605668787216,
+      "risk_ci_high": 20.09491563512579,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007695670001339749
+    },
+    {
+      "project_id": "PRJ-00157",
+      "unified_risk": 23.30057689366147,
+      "risk_ci_low": 19.169790920736475,
+      "risk_ci_high": 27.43136286658647,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007122999995772261
+    },
+    {
+      "project_id": "PRJ-00158",
+      "unified_risk": 15.353411948093784,
+      "risk_ci_low": 11.608784647226589,
+      "risk_ci_high": 19.09803924896098,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010298710003553424
+    },
+    {
+      "project_id": "PRJ-00159",
+      "unified_risk": 32.636908832832276,
+      "risk_ci_low": 28.575894672601112,
+      "risk_ci_high": 36.69792299306344,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.000956335999944713
+    },
+    {
+      "project_id": "PRJ-00160",
+      "unified_risk": 18.80895598016878,
+      "risk_ci_low": 15.337114681884277,
+      "risk_ci_high": 22.28079727845328,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009285550004278775
+    },
+    {
+      "project_id": "PRJ-00161",
+      "unified_risk": 17.293307323327824,
+      "risk_ci_low": 13.391819805340361,
+      "risk_ci_high": 21.194794841315286,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007500299998355331
+    },
+    {
+      "project_id": "PRJ-00162",
+      "unified_risk": 18.781616004641318,
+      "risk_ci_low": 14.866395181607299,
+      "risk_ci_high": 22.696836827675337,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009311269996032934
+    },
+    {
+      "project_id": "PRJ-00163",
+      "unified_risk": 21.326265598768035,
+      "risk_ci_low": 17.876633072030856,
+      "risk_ci_high": 24.775898125505215,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007681280003453139
+    },
+    {
+      "project_id": "PRJ-00164",
+      "unified_risk": 16.896609072354014,
+      "risk_ci_low": 13.227695082397513,
+      "risk_ci_high": 20.565523062310515,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009527169995635631
+    },
+    {
+      "project_id": "PRJ-00165",
+      "unified_risk": 19.25469480412878,
+      "risk_ci_low": 15.254313041523009,
+      "risk_ci_high": 23.255076566734548,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0009438609995413572
+    },
+    {
+      "project_id": "PRJ-00166",
+      "unified_risk": 13.90630365319979,
+      "risk_ci_low": 10.83435979689576,
+      "risk_ci_high": 16.978247509503824,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007456020002791774
+    },
+    {
+      "project_id": "PRJ-00167",
+      "unified_risk": 23.55828055304218,
+      "risk_ci_low": 19.873715534561253,
+      "risk_ci_high": 27.24284557152311,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007449449994965107
+    },
+    {
+      "project_id": "PRJ-00168",
+      "unified_risk": 30.0481611998565,
+      "risk_ci_low": 27.023359495860756,
+      "risk_ci_high": 33.07296290385225,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.000693085999955656
+    },
+    {
+      "project_id": "PRJ-00169",
+      "unified_risk": 11.571537668196779,
+      "risk_ci_low": 7.99895524858595,
+      "risk_ci_high": 15.144120087807607,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0006880840001031174
+    },
+    {
+      "project_id": "PRJ-00170",
+      "unified_risk": 20.71673494921123,
+      "risk_ci_low": 17.648256924098174,
+      "risk_ci_high": 23.785212974324285,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.001021592999677523
+    },
+    {
+      "project_id": "PRJ-00171",
+      "unified_risk": 22.906979942729773,
+      "risk_ci_low": 18.864114604462028,
+      "risk_ci_high": 26.94984528099752,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0009234310000465484
+    },
+    {
+      "project_id": "PRJ-00172",
+      "unified_risk": 8.328578670699653,
+      "risk_ci_low": 5.171662690336088,
+      "risk_ci_high": 11.485494651063217,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0009692149997135857
+    },
+    {
+      "project_id": "PRJ-00173",
+      "unified_risk": 9.720327455429858,
+      "risk_ci_low": 6.65857394729667,
+      "risk_ci_high": 12.782080963563047,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0010400090004623053
+    },
+    {
+      "project_id": "PRJ-00174",
+      "unified_risk": 18.587384914371775,
+      "risk_ci_low": 14.801450289256824,
+      "risk_ci_high": 22.373319539486726,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007111710001481697
+    },
+    {
+      "project_id": "PRJ-00175",
+      "unified_risk": 11.929800821884786,
+      "risk_ci_low": 8.743155184733824,
+      "risk_ci_high": 15.116446459035748,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0007214440001916955
+    },
+    {
+      "project_id": "PRJ-00176",
+      "unified_risk": 29.824466210625626,
+      "risk_ci_low": 26.43885432564277,
+      "risk_ci_high": 33.21007809560848,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0008716920001461403
+    },
+    {
+      "project_id": "PRJ-00177",
+      "unified_risk": 33.71571487393352,
+      "risk_ci_low": 30.184716884593954,
+      "risk_ci_high": 37.24671286327309,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 4,
+      "latency_seconds": 0.00099295899963181
+    },
+    {
+      "project_id": "PRJ-00178",
+      "unified_risk": 15.090155908566082,
+      "risk_ci_low": 11.779774195174284,
+      "risk_ci_high": 18.40053762195788,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.001214588999573607
+    },
+    {
+      "project_id": "PRJ-00179",
+      "unified_risk": 22.071896111311933,
+      "risk_ci_low": 18.47169979929584,
+      "risk_ci_high": 25.672092423328024,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007829390006008907
+    },
+    {
+      "project_id": "PRJ-00180",
+      "unified_risk": 16.591241076190858,
+      "risk_ci_low": 13.414502769618315,
+      "risk_ci_high": 19.767979382763404,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007091359993864899
+    },
+    {
+      "project_id": "PRJ-00181",
+      "unified_risk": 27.784172912274496,
+      "risk_ci_low": 24.35458461810478,
+      "risk_ci_high": 31.21376120644421,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007266499997058418
+    },
+    {
+      "project_id": "PRJ-00182",
+      "unified_risk": 16.3734311499162,
+      "risk_ci_low": 13.569343399996626,
+      "risk_ci_high": 19.177518899835775,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010491550001461292
+    },
+    {
+      "project_id": "PRJ-00183",
+      "unified_risk": 18.46620918682462,
+      "risk_ci_low": 15.104199972751683,
+      "risk_ci_high": 21.82821840089756,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010051489998659235
+    },
+    {
+      "project_id": "PRJ-00184",
+      "unified_risk": 21.83478930024755,
+      "risk_ci_low": 18.810644349140475,
+      "risk_ci_high": 24.858934251354626,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0010888249998970423
+    },
+    {
+      "project_id": "PRJ-00185",
+      "unified_risk": 21.165828817795468,
+      "risk_ci_low": 17.592830830951744,
+      "risk_ci_high": 24.738826804639192,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007238449998112628
+    },
+    {
+      "project_id": "PRJ-00186",
+      "unified_risk": 16.2851906711285,
+      "risk_ci_low": 12.346899808791065,
+      "risk_ci_high": 20.223481533465936,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0006743269996150048
+    },
+    {
+      "project_id": "PRJ-00187",
+      "unified_risk": 30.27437587522481,
+      "risk_ci_low": 27.006456555924544,
+      "risk_ci_high": 33.542295194525074,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007114330001058988
+    },
+    {
+      "project_id": "PRJ-00188",
+      "unified_risk": 20.23549807134932,
+      "risk_ci_low": 16.490660378891857,
+      "risk_ci_high": 23.98033576380678,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0011503200003062375
+    },
+    {
+      "project_id": "PRJ-00189",
+      "unified_risk": 10.845662212304486,
+      "risk_ci_low": 7.87771351930591,
+      "risk_ci_high": 13.813610905303062,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.001239060999978392
+    },
+    {
+      "project_id": "PRJ-00190",
+      "unified_risk": 19.591914330024217,
+      "risk_ci_low": 16.133434090682975,
+      "risk_ci_high": 23.05039456936546,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0008136090000334661
+    },
+    {
+      "project_id": "PRJ-00191",
+      "unified_risk": 20.98240311152115,
+      "risk_ci_low": 17.533926122045223,
+      "risk_ci_high": 24.43088010099708,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007201239995993092
+    },
+    {
+      "project_id": "PRJ-00192",
+      "unified_risk": 11.33998183453702,
+      "risk_ci_low": 7.84203836353779,
+      "risk_ci_high": 14.837925305536253,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0006534160002047429
+    },
+    {
+      "project_id": "PRJ-00193",
+      "unified_risk": 22.04974233842867,
+      "risk_ci_low": 18.637980955878177,
+      "risk_ci_high": 25.46150372097916,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006758520003131707
+    },
+    {
+      "project_id": "PRJ-00194",
+      "unified_risk": 23.19372892618241,
+      "risk_ci_low": 19.61601616969875,
+      "risk_ci_high": 26.77144168266607,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0013565220006057643
+    },
+    {
+      "project_id": "PRJ-00195",
+      "unified_risk": 24.787967069766832,
+      "risk_ci_low": 20.983392002731286,
+      "risk_ci_high": 28.59254213680238,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.000802699000814755
+    },
+    {
+      "project_id": "PRJ-00196",
+      "unified_risk": 7.405362771224173,
+      "risk_ci_low": 3.627661207312627,
+      "risk_ci_high": 11.183064335135718,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 1,
+      "latency_seconds": 0.0009004240000649588
+    },
+    {
+      "project_id": "PRJ-00197",
+      "unified_risk": 16.080266600731157,
+      "risk_ci_low": 12.047114102130982,
+      "risk_ci_high": 20.11341909933133,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 2,
+      "latency_seconds": 0.0007559960004073218
+    },
+    {
+      "project_id": "PRJ-00198",
+      "unified_risk": 27.83596338322817,
+      "risk_ci_low": 23.809550173748875,
+      "risk_ci_high": 31.862376592707463,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0007212299997263472
+    },
+    {
+      "project_id": "PRJ-00199",
+      "unified_risk": 25.452551457118695,
+      "risk_ci_low": 22.189759364113776,
+      "risk_ci_high": 28.715343550123613,
+      "n_sentences": 11,
+      "n_cited_sentences": 11,
+      "expert_risk_label": 3,
+      "latency_seconds": 0.0006176349997986108
+    }
+  ]
+}
